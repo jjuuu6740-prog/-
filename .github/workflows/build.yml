@@ -1,0 +1,10 @@
+MangaTarjim.zip
+└─ MangaTarjim/
+   ├─ project.yml
+   └─ Sources/
+      ├─ App.swift         التبويبات والإعدادات
+      ├─ Library.swift     المكتبة والاستيراد
+      ├─ Reader.swift      القارئ والفقاعات
+      ├─ Translator.swift  قراءة النص والترجمة
+      └─ Source.swift      واجهة المصادر الموحدة
+build.yml                  البناء على GitHub
